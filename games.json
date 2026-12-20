@@ -1,0 +1,18 @@
+{
+  "catalog_version": 1,
+  "updated": "2026-12-20",
+  "games": [
+    {
+      "id": "007-first-light",
+      "title": "007 First Light",
+      "creator": "IO Interactive",
+      "version": "1.0.0",
+      "size": 46032740,
+      "cover_url": "https://raw.githubusercontent.com/ClaroBox/clarobox/main/assets/007.png",
+      "patch_url": "https://github.com/ClaroBox/clarobox/releases/download/v1.0.0/007_first_light_ar_v1.0.clarobox",
+      "sha256": "614ce55f5bf9ca82160de72adfc6e621476f479fe4e7dd54b002be77f969bc24",
+      "detect_exe": "Retail\\007FirstLight.exe",
+      "status": "ready"
+    }
+  ]
+}
